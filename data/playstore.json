@@ -21,7 +21,7 @@
     "video": null,
     "score": 4.49,
     "scoreText": "4.5",
-    "ratings": 59361,
+    "ratings": 59364,
     "reviews": 127,
     "installs": "1,000,000+",
     "minInstalls": 1000000,
@@ -46,6 +46,22 @@
     "androidVersion": "7.0",
     "features": [],
     "recentReviews": [
+      {
+        "id": "05860586-3519-421d-8686-438f8c880d1b",
+        "userName": "Muhammad raza",
+        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJVQ5RCunanU4UYJuwtOoojpZhqJroeF_e9mhQBp3kKDk6_NQ=mo",
+        "date": "2026-12-15T20:30:00.421Z",
+        "score": 5,
+        "text": "for you"
+      },
+      {
+        "id": "e22d2725-c475-4e9d-8f92-e44b483c0541",
+        "userName": "Muhammad Bilal",
+        "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWawAN3sc182JzRxrbBY8cuaoGQPW5DAORKNWlheGdZKdruFUZz",
+        "date": "2026-12-15T14:05:47.211Z",
+        "score": 5,
+        "text": "Musa jutt AK-47"
+      },
       {
         "id": "b0c11125-87d3-4233-9ab4-99ff849b653b",
         "userName": "Muhammad nawaz Muhammad azam",
@@ -125,22 +141,6 @@
         "date": "2026-11-04T17:42:08.580Z",
         "score": 5,
         "text": "I like it"
-      },
-      {
-        "id": "9d3834aa-2c19-456a-be4e-dc9d81d32298",
-        "userName": "Ali Sawal",
-        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJV3RrdDQuQnmrRSc-qbgOHSZaWVeGBqQnhqoZVgQ8An4HZew=mo",
-        "date": "2026-11-04T10:59:54.270Z",
-        "score": 5,
-        "text": "for you ❤️❤️💓❤️💓"
-      },
-      {
-        "id": "3c043db1-904f-4bce-89f9-d45b407956c9",
-        "userName": "Ishfaq Kiayni",
-        "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVAolVR9rzyZsSnnyibQ3S3uClBxb3zonWtKbtPZBEhfqOSvGY4",
-        "date": "2026-11-01T08:28:00.870Z",
-        "score": 5,
-        "text": "گڈ ایپ"
       }
     ]
   },
@@ -164,7 +164,7 @@
     "video": null,
     "score": 4.12,
     "scoreText": "4.1",
-    "ratings": 6292,
+    "ratings": 6299,
     "reviews": 119,
     "installs": "500,000+",
     "minInstalls": 500000,
@@ -313,7 +313,7 @@
     "reviews": 11,
     "installs": "10,000+",
     "minInstalls": 10000,
-    "maxInstalls": 20836,
+    "maxInstalls": 21041,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -715,7 +715,7 @@
     "reviews": 0,
     "installs": "1,000+",
     "minInstalls": 1000,
-    "maxInstalls": 3646,
+    "maxInstalls": 3674,
     "price": 0,
     "free": true,
     "currency": "USD",
