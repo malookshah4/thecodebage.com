@@ -21,11 +21,11 @@
     "video": null,
     "score": 4.49,
     "scoreText": "4.5",
-    "ratings": 59371,
+    "ratings": 59377,
     "reviews": 127,
     "installs": "1,000,000+",
     "minInstalls": 1000000,
-    "maxInstalls": 1979771,
+    "maxInstalls": 1979885,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -46,6 +46,14 @@
     "androidVersion": "7.0",
     "features": [],
     "recentReviews": [
+      {
+        "id": "e0d602f5-a480-414f-8090-de6c6ae2fd86",
+        "userName": "Mast Song",
+        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJXlz0y3ujz3UPEAAt8rJWtG4qAQYYOMb8p3EsQzlPQBQ9VDw=mo",
+        "date": "2026-12-21T06:54:01.334Z",
+        "score": 1,
+        "text": "بلال gull"
+      },
       {
         "id": "4cded0df-635c-4227-b26b-856f8a6dcc86",
         "userName": "Hamid Mehar",
@@ -133,14 +141,6 @@
         "date": "2026-11-04T17:42:08.580Z",
         "score": 5,
         "text": "I like it"
-      },
-      {
-        "id": "9d3834aa-2c19-456a-be4e-dc9d81d32298",
-        "userName": "Ali Sawal",
-        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJV3RrdDQuQnmrRSc-qbgOHSZaWVeGBqQnhqoZVgQ8An4HZew=mo",
-        "date": "2026-11-04T10:59:54.270Z",
-        "score": 5,
-        "text": "for you ❤️❤️💓❤️💓"
       }
     ]
   },
@@ -164,11 +164,11 @@
     "video": null,
     "score": 4.12,
     "scoreText": "4.1",
-    "ratings": 6336,
+    "ratings": 6349,
     "reviews": 119,
     "installs": "500,000+",
     "minInstalls": 500000,
-    "maxInstalls": 738244,
+    "maxInstalls": 738815,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -189,6 +189,14 @@
     "androidVersion": "7.1",
     "features": [],
     "recentReviews": [
+      {
+        "id": "8ed054f6-2581-4fc5-861b-37fd6de77dc3",
+        "userName": "Ali Bayamba",
+        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKZ48jdpZmwI_mVYGwVp9adJ3FAVujWgR2gv-HvT9C2aVv8IA=mo",
+        "date": "2026-12-20T20:27:48.967Z",
+        "score": 5,
+        "text": "perfect👍"
+      },
       {
         "id": "aed50ec8-9f44-43a3-85da-ccd51a9340ca",
         "userName": "felix koskey",
@@ -276,14 +284,6 @@
         "date": "2026-11-07T19:12:53.910Z",
         "score": 5,
         "text": "wonderfull"
-      },
-      {
-        "id": "4aab09f7-5cba-4e2f-bf8d-8150d2d65d6b",
-        "userName": "Fadilah Hj Ahamed",
-        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocICMUU0qxbBnhhDoaxyCytya5cNJmZpFhy6bIYdjI63R76f5Q=mo",
-        "date": "2026-11-05T08:41:21.503Z",
-        "score": 5,
-        "text": "fun to use for fooling friends"
       }
     ]
   },
@@ -313,7 +313,7 @@
     "reviews": 11,
     "installs": "10,000+",
     "minInstalls": 10000,
-    "maxInstalls": 21426,
+    "maxInstalls": 21628,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -468,7 +468,7 @@
     "reviews": 1,
     "installs": "10,000+",
     "minInstalls": 10000,
-    "maxInstalls": 10384,
+    "maxInstalls": 10424,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -618,7 +618,7 @@
     "reviews": 2,
     "installs": "10,000+",
     "minInstalls": 10000,
-    "maxInstalls": 35953,
+    "maxInstalls": 36128,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -651,7 +651,7 @@
       {
         "id": "006a0b39-ad9e-4cc3-9eea-2f7f0c63d225",
         "userName": "Nikolai Tabor",
-        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKUyX1Ea1fllmuxgsxCYgoQRRCBB_Rpkx4tR6iKYAyX5_wL0Q=mo",
+        "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWsVOChSsyGpQ3v41LM5ng6PpCmyuZot1hcjZfTDKW_IC3ljPjG",
         "date": "2026-12-02T03:10:10.418Z",
         "score": 1,
         "text": "bad"
@@ -715,7 +715,7 @@
     "reviews": 0,
     "installs": "1,000+",
     "minInstalls": 1000,
-    "maxInstalls": 3769,
+    "maxInstalls": 3800,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -745,6 +745,14 @@
       "Original clip mode for un-cropped highlights"
     ],
     "recentReviews": [
+      {
+        "id": "5773f30b-fd30-4f7f-90e9-7aecfdb7293c",
+        "userName": "Stanley Ekene",
+        "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUvEKdgjkLbOREvAcB6JUXMISLV8MptLyDtSq1TEgn9o_cj9edK",
+        "date": "2026-12-21T08:58:34.548Z",
+        "score": 5,
+        "text": "one love"
+      },
       {
         "id": "4e98ac5d-8650-445b-8f4f-33eba773317e",
         "userName": "Vishal Ray",
@@ -832,14 +840,6 @@
         "date": "2026-08-21T09:21:05.125Z",
         "score": 4,
         "text": "A very good app but too many ads"
-      },
-      {
-        "id": "e75c8da1-acad-484f-893e-7890ad4866a9",
-        "userName": "Manoj Yadav",
-        "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIPE1VT30ve9A5BPAs23yYeHiYBssdHljaQ74Sin0FZNI7_Rg=mo",
-        "date": "2026-08-09T12:23:59.531Z",
-        "score": 5,
-        "text": "mujhhe achha laga ye app"
       }
     ]
   },
@@ -869,7 +869,7 @@
     "reviews": 0,
     "installs": "1,000+",
     "minInstalls": 1000,
-    "maxInstalls": 1876,
+    "maxInstalls": 1880,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -1184,7 +1184,7 @@
     "reviews": 0,
     "installs": "500+",
     "minInstalls": 500,
-    "maxInstalls": 503,
+    "maxInstalls": 517,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -1237,7 +1237,7 @@
     "reviews": 0,
     "installs": "500+",
     "minInstalls": 500,
-    "maxInstalls": 709,
+    "maxInstalls": 719,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -1393,7 +1393,7 @@
     "reviews": 0,
     "installs": "100+",
     "minInstalls": 100,
-    "maxInstalls": 157,
+    "maxInstalls": 158,
     "price": 0,
     "free": true,
     "currency": "USD",
@@ -1513,7 +1513,7 @@
     "reviews": 0,
     "installs": "100+",
     "minInstalls": 100,
-    "maxInstalls": 404,
+    "maxInstalls": 405,
     "price": 0,
     "free": true,
     "currency": "USD",
